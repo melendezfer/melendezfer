@@ -1,16 +1,32 @@
-## Hi there 👋
+cat > README.md << 'README'
 
-<!--
-**melendezfer/melendezfer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Fernando Meléndez — Tecnólogo ADSI
 
-Here are some ideas to get you started:
+Automatización e inteligencia artificial para la industria colombiana.
+Basado en Soacha, Cundinamarca.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+- **Automatización**: N8N, Python, FastAPI
+- **IA local**: Ollama, LLaMA 3.2
+- **Infraestructura**: Docker, Docker Compose, WSL2
+- **Backend**: Node.js, APIs REST
+- **DevOps**: Git, GitHub, Linux (Ubuntu)
+
+## Proyectos
+
+| Proyecto                                                              | Descripción                                        | Stack                  |
+| --------------------------------------------------------------------- | -------------------------------------------------- | ---------------------- |
+| [agente-ia](https://github.com/melendezfer/agente-ia)                 | Agente conversacional local sin APIs de pago       | FastAPI · N8N · Ollama |
+| [n8n-local](https://github.com/melendezfer/n8n-local)                 | Infraestructura Docker para automatización con LLM | Docker · N8N · Ollama  |
+| [proyecto-git-demo](https://github.com/melendezfer/proyecto-git-demo) | Framework HTTP construido con Node.js nativo       | Node.js · ESModules    |
+
+## Enfoque
+
+Construyo soluciones de automatización e IA orientadas a sectores colombianos:
+fintech, BPO, manufactura y sector público.
+
+## Contacto
+
+- GitHub: [@melendezfer](https://github.com/melendezfer)
+  README
